@@ -1,0 +1,3 @@
+Abra o arquivo hello_world.txt, adicione algum texto, salve-o e adicione-o à área de preparação. 
+Você pode usar o comando git add .para adicionar todos os arquivos do diretório atual e de todos os diretórios subsequentes
+à área de preparação. Em seguida, digite git statusnovamente e tudo deverá estar na área de preparação.
